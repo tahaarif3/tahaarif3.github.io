@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Closed-loop PID motor controller | Taha Arif</title>
+  <meta name="description" content="Control motor speed across eight setpoints and watch the response in real time.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html" aria-label="Taha Arif home">
+        <img src="../assets/mark.svg" alt="" width="40" height="30">
+        <span>Taha Arif</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" aria-current="location">Projects</a>
+        <a href="../resume.html">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap case">
+    <div class="page-heading">
+      <a class="line-link back" href="../projects.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
+      <p class="overline">Embedded control</p>
+      <h1>Closed-loop PID motor controller</h1>
+      <p class="intro">Control motor speed across eight setpoints and watch the response in real time.</p>
+      <div class="tags"><span>Raspberry Pi Pico W</span><span>C</span><span>PID</span><span>UART</span><span>WebSockets</span></div>
+    </div>
+    <section>
+      <h2>What I built</h2>
+      <p>I wrote a PID speed controller in C for a Raspberry Pi Pico W. The controller compares encoder feedback with the requested speed, then adjusts the motor command. Output saturation limits that command, and anti-windup keeps the integral term from accumulating when the output hits its limit.</p>
+      <p>I sent telemetry over UART and used a WebSocket bridge to display live updates while tuning the controller.</p>
+    </section>
+    <figure>
+      <picture>
+        <source media="(max-width: 620px)" srcset="../assets/diagrams/motor-mobile.svg">
+        <img src="../assets/diagrams/motor.svg" width="780" height="346" alt="The Pico W compares the requested speed with encoder feedback and commands the motor. UART carries telemetry to a WebSocket bridge and live display.">
+      </picture>
+      <figcaption>The encoder closes the speed loop. A separate telemetry path carries the measurements to the display.</figcaption>
+    </figure>
+    <section>
+      <h2>Measured results</h2>
+      <dl class="results">
+        <div><dt>Overshoot</dt><dd>10%</dd></div>
+        <div><dt>Settling time</dt><dd>1.0 s</dd></div>
+        <div><dt>Live telemetry</dt><dd>20 Hz</dd></div>
+      </dl>
+      <p>I measured overshoot and settling time across eight speed setpoints. The display received 20 updates per second.</p>
+    </section>
+    <!-- MEDIA: Insert figures for actual photos or plots and a demo video here.
+         Copy the optional blocks from templates/project.html when assets exist. -->
+    <!-- REPOSITORY: Insert a project-specific GitHub link here when available. -->
+    <section>
+      <h2>What I learned</h2>
+      <p>When the motor command hits its limit, the error can keep accumulating. Anti-windup matters most when the requested speed comes back within reach. It lets the controller respond without first unwinding a large stored error.</p>
+    </section>
+    <section class="more" aria-label="More projects">
+      <a class="line-link" href="../projects.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
+      <a class="line-link next" href="quadcopter.html">Mini quadcopter <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© Taha Arif</span>
+      <div class="foot-links">
+        <a href="https://github.com/tahaarif3">GitHub</a>
+        <a href="https://www.linkedin.com/in/taha-arif3">LinkedIn</a>
+        <a href="mailto:tza47676@uga.edu">Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

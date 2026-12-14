@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini quadcopter | Taha Arif</title>
+  <meta name="description" content="Build a flying quadcopter and explore flight control by writing a separate firmware implementation.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html" aria-label="Taha Arif home">
+        <img src="../assets/mark.svg" alt="" width="40" height="30">
+        <span>Taha Arif</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" aria-current="location">Projects</a>
+        <a href="../resume.html">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap case">
+    <div class="page-heading">
+      <a class="line-link back" href="../projects.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
+      <p class="overline">Flight control</p>
+      <h1>Mini quadcopter</h1>
+      <p class="intro">Build a flying quadcopter and explore flight control by writing a separate firmware implementation.</p>
+      <div class="tags"><span>Onshape</span><span>F405</span><span>Betaflight</span><span>ESP32</span><span>CRSF</span><span>DShot300</span></div>
+    </div>
+    <section>
+      <h2>What I built</h2>
+      <p><strong>Flying hardware.</strong> A mechanical engineering partner and I built a quadcopter with a 3D-printed frame designed in Onshape. We used an F405 flight controller running Betaflight and an electronic speed controller (ESC) stack.</p>
+      <p><strong>Custom firmware.</strong> In parallel, I wrote ESP32 firmware for gyro calibration, roll and pitch estimation, and CRSF receiver input with failsafe handling. Cascaded PID loops feed a quad-X mixer, and a four-channel DShot300 driver sends the motor commands.</p>
+    </section>
+    <figure>
+      <picture>
+        <source media="(max-width: 620px)" srcset="../assets/diagrams/quad-mobile.svg">
+        <img src="../assets/diagrams/quad.svg" width="780" height="388" alt="The demonstrated quadcopter uses an F405 running Betaflight with an ESC stack. The separate ESP32 firmware combines attitude and CRSF inputs in cascaded PID, then mixes quad-X outputs for four DShot300 channels.">
+      </picture>
+      <figcaption>The F405 stack powered the flight demo. The ESP32 path shows my separate firmware implementation.</figcaption>
+    </figure>
+    <section>
+      <h2>Flight demo and firmware</h2>
+      <p><strong>Flight demo.</strong> We flew and demonstrated the quadcopter using Betaflight on the F405.</p>
+      <p><strong>ESP32 implementation.</strong> I wrote the custom firmware around a 1 kHz control loop with four DShot300 outputs.</p>
+    </section>
+    <!-- MEDIA: Insert figures for actual photos or plots and a demo video here.
+         Copy the optional blocks from templates/project.html when assets exist. -->
+    <!-- REPOSITORY: Insert a project-specific GitHub link here when available. -->
+    <section>
+      <h2>What I learned</h2>
+      <p>The attitude estimate and the pilot’s commands enter the controller through different paths. Following them through the PID loops and the mixer helped me see how one roll or pitch request becomes four coordinated motor commands.</p>
+    </section>
+    <section class="more" aria-label="More projects">
+      <a class="line-link" href="../projects.html"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
+      <a class="line-link next" href="trilliant.html">Trilliant internship <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© Taha Arif</span>
+      <div class="foot-links">
+        <a href="https://github.com/tahaarif3">GitHub</a>
+        <a href="https://www.linkedin.com/in/taha-arif3">LinkedIn</a>
+        <a href="mailto:tza47676@uga.edu">Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
