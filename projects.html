@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Taha Arif</title>
+  <meta name="description" content="Motor control, quadcopter firmware and STM32 review, plus current work in robotics, electronics and FPGA design.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="Taha Arif home">
+        <img src="assets/mark.svg" alt="" width="40" height="30">
+        <span>Taha Arif</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="resume.html">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="page-heading">
+      <p class="overline"><svg aria-hidden="true" viewBox="0 0 34 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"><path d="M0 13h6V4h9v9h9V4h9"/></svg> Engineering portfolio</p>
+      <h1>Projects<span class="stop">.</span></h1>
+    </div>
+    <ul class="cards">
+        <li>
+          <a class="card" href="projects/motor-controller.html">
+            <div class="drawing">
+              <img src="assets/illustrations/motor.svg" alt="" width="400" height="220">
+            </div>
+            <div class="card-content">
+              <div class="title-row"><h2>PID motor controller</h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+              <p>I used encoder feedback to control motor speed and streamed live telemetry at 20 Hz.</p>
+              <div class="tags"><span>Pico W</span><span>C</span><span>PID</span></div>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="projects/quadcopter.html">
+            <div class="drawing">
+              <img src="assets/illustrations/quad.svg" alt="" width="400" height="220">
+            </div>
+            <div class="card-content">
+              <div class="title-row"><h2>Mini quadcopter</h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+              <p>A flying Betaflight build with a 3D-printed frame and a separate ESP32 firmware project.</p>
+              <div class="tags"><span>F405</span><span>ESP32</span><span>Onshape</span></div>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="projects/trilliant.html">
+            <div class="drawing">
+              <img src="assets/illustrations/stm32.svg" alt="" width="400" height="220">
+            </div>
+            <div class="card-content">
+              <div class="title-row"><h2>Trilliant internship</h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+              <p>I reverse-engineered STM32 firmware and identified six security flaws during my internship.</p>
+              <div class="tags"><span>STM32</span><span>C</span><span>Firmware</span></div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    <section class="builds" aria-labelledby="building">
+      <h2 id="building">Currently building</h2>
+      <ul>
+        <li>FPGA neural network accelerator on a Cyclone 10 LP board</li>
+        <li>Analog neural network built with op-amps</li>
+        <li>Autonomous mapping car</li>
+        <li>ESP32 and BME280 sensor PCB in KiCad for IoT monitoring</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© Taha Arif</span>
+      <div class="foot-links">
+        <a href="https://github.com/tahaarif3">GitHub</a>
+        <a href="https://www.linkedin.com/in/taha-arif3">LinkedIn</a>
+        <a href="mailto:tza47676@uga.edu">Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
