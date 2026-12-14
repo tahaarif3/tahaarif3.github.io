@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none" stroke="#2256bc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Geared motor with a projecting shaft and rear encoder</title>
+<defs>
+ <linearGradient id="metal" x2="0" y2="1">
+  <stop stop-color="#deeaff"/><stop offset=".25" stop-color="#f8fbff"/><stop offset=".65" stop-color="#e4eeff"/><stop offset="1" stop-color="#c4dafa"/>
+ </linearGradient>
+ <linearGradient id="cap" x2=".7" y2="1">
+  <stop stop-color="#f9fcff"/><stop offset="1" stop-color="#d6e5fe"/>
+ </linearGradient>
+</defs>
+<g transform="translate(198 111) scale(1.05) rotate(-23)">
+<path stroke="#6795d8" stroke-width="1" stroke-dasharray="10 4 2 4" d="M-173 0H175M-47 -82V80"/>
+<g stroke-width="1.4" fill="#e7efff"><path d="M91 -21h36v8H91ZM91 15h36v8H91Z"/>
+<path stroke-width="1" d="M121 -19v4m0 32v4"/></g>
+<path d="M87 -42H100a21 42 0 0 1 0 84H87Z" fill="url(#metal)"/>
+<ellipse cx="87" rx="21" ry="42" fill="url(#cap)"/><path d="M72 -46H85a23 46 0 0 1 0 92H72Z" fill="url(#metal)"/>
+<ellipse cx="72" rx="23" ry="46" fill="url(#cap)"/><path d="M78 -46a23 46 0 0 1 0 92"/><path d="M-7 -49H73a24 49 0 0 1 0 98H-7Z" fill="url(#metal)"/>
+<ellipse cx="-7" rx="24" ry="49" fill="url(#cap)"/><path d="M65 -49a24 49 0 0 1 0 98"/><path stroke-width="1" d="M26 -42h45M35 39h42M36 42h36M33 45h33M25 -37h26" opacity=".65"/>
+<path stroke-width="2" fill="#5f90df" d="M69 -31h9l3 5h-9Zm10 18h8l1 7h-8Zm1 20h8l-1 7h-8ZM73 27h8l-3 5h-8Z"/>
+<path d="M33 -19l16 0q4 0 5 5t-4 5H34q-4 0-5-5t4-5ZM34 10h16q5 0 4 5t-5 5H33q-5 0-4-5t5-5Z" fill="#b2cffc"/>
+<path d="M30 -14h21M30 15h21" stroke-width="1"/>
+<path d="M-15 -53H-5a26 53 0 0 1 0 106H-15Z" fill="url(#metal)"/>
+<ellipse cx="-15" rx="26" ry="53" fill="url(#cap)"/><path d="M-10 -53a26 53 0 0 1 0 106"/><path d="M-51 -51H-16a25 51 0 0 1 0 102H-51Z" fill="url(#metal)"/>
+<ellipse cx="-51" rx="25" ry="51" fill="url(#cap)"/><path d="M-46 -51a25 51 0 0 1 0 102"/><path d="M-23 -51a25 51 0 0 1 0 102"/><path d="M-57 -53H-52a26 53 0 0 1 0 106H-57Z" fill="url(#metal)"/>
+<ellipse cx="-57" rx="26" ry="53" fill="url(#cap)"/><ellipse cx="-57" rx="23" ry="48" stroke-width="1"/><ellipse cx="-38.2" cy="0.0" rx="2.5" ry="4.6" fill="#aac9fb"/><ellipse cx="-47.6" cy="32.9" rx="2.5" ry="4.6" fill="#aac9fb"/><ellipse cx="-66.4" cy="32.9" rx="2.5" ry="4.6" fill="#aac9fb"/><ellipse cx="-75.8" cy="0.0" rx="2.5" ry="4.6" fill="#aac9fb"/><ellipse cx="-66.4" cy="-32.9" rx="2.5" ry="4.6" fill="#aac9fb"/><ellipse cx="-47.6" cy="-32.9" rx="2.5" ry="4.6" fill="#aac9fb"/><path d="M-66 -21H-57a10 21 0 0 1 0 42H-66Z" fill="url(#metal)"/>
+<ellipse cx="-66" rx="10" ry="21" fill="url(#cap)"/><path d="M-72 -16H-66a8 16 0 0 1 0 32H-72Z" fill="url(#metal)"/>
+<ellipse cx="-72" rx="8" ry="16" fill="url(#cap)"/><path d="M-119 -9H-72a4.7 9 0 0 1 0 18H-119Z" fill="url(#metal)"/>
+<ellipse cx="-119" rx="4.7" ry="9" fill="url(#cap)"/><path d="M-119 -9h35l4 4h-35Z" fill="#f7fbff"/>
+<path d="M-147 0h48" stroke="#6087cd" stroke-dasharray="9 4 2 4" stroke-width="1"/>
+</g>
+</svg>

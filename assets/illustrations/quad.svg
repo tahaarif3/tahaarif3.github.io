@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none" stroke="#2256bc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<title>Four-rotor airframe with a central electronics stack</title>
+<defs>
+ <linearGradient id="metal" x2="0" y2="1">
+  <stop stop-color="#deeaff"/><stop offset=".25" stop-color="#f8fbff"/><stop offset=".65" stop-color="#e4eeff"/><stop offset="1" stop-color="#c4dafa"/>
+ </linearGradient>
+ <linearGradient id="cap" x2=".7" y2="1">
+  <stop stop-color="#f9fcff"/><stop offset="1" stop-color="#d6e5fe"/>
+ </linearGradient>
+</defs>
+<defs>
+<g id="rotor">
+ <g fill="url(#metal)"><path d="M-16 -6v18a16 8.5 0 0 0 32 0V-6Z"/>
+ <path d="M-17 -3v12a17 9 0 0 0 34 0V-3Z"/>
+ <ellipse cy="-4" rx="17" ry="9.5" fill="#edf4ff"/>
+ <ellipse cy="-5" rx="11.5" ry="6.5" fill="#cddffd"/></g>
+ <path d="M-14 4v6m5-4v6m6-5v6m6-6v6m6-7v6m5-8v6" stroke-width="1.2"/>
+ <g transform="translate(0 -11) scale(1 .55)">
+  <path id="blade" d="M-2 -3C12 -12 25 -12 50 -7Q61 -5 58 3C40 5 24 6 3 4Z" fill="#d5e6ff"/>
+  <use href="#blade" transform="rotate(180)"/>
+  <path d="M-50 1L50 -1" stroke-width="1"/>
+ </g>
+ <path d="M-5 -15v6q5 5 10 0v-6" fill="#c4dbfc"/>
+ <ellipse cy="-15" rx="5" ry="2.8" fill="#fff"/>
+</g>
+<g id="body">
+ <path d="M-99 -32l7 -18 77 26 61 -39 15 9 -42 38 86 37 -9 18L13 9 -48 54 -65 43 -23 0Z"/>
+ <path d="M-90 -40L-2 -9 54 -56M-55 46L-2 -9 93 29" stroke-width="1"/>
+</g>
+</defs>
+<g transform="translate(200 114)">
+ <g stroke-width="1" stroke-dasharray="11 4 2 4" stroke="#8caee7">
+  <path d="M-142 -63L148 53M-95 82L99 -93"/>
+ </g>
+ <use href="#body" transform="translate(0 19)" fill="#afcbfa"/>
+ <use href="#body" transform="translate(0 14)" fill="#ecf4ff"/>
+ <use href="#rotor" transform="translate(-96 -35) skewY(9)"/>
+ <use href="#rotor" transform="translate(54 -51) skewY(-13)"/>
+ <path d="M-43 -4l20 -19 66 19v17L23 29 -43 9Z" fill="url(#metal)"/>
+ <path d="M-43 0l66 21 20 -19M23 16v12M-32 1v8m5-6v8m5-6v7m5-6v8"/>
+ <g stroke-width="3"><path d="M-37 -6v-13M-19 -18v-12M35 -5v-12M20 12v-14"/></g>
+ <path d="M-48 -17l25 -20 70 20v5L22 8 -48 -12Z" fill="#c1d9ff"/>
+ <path d="M-48 -17l25 -20 70 20L22 3Z" fill="url(#cap)"/>
+ <path d="M-29 -17l12 -11 41 12L12 -5Z" fill="#cfdef8"/>
+ <g fill="#2860c4"><circle cx="-38" cy="-17" r="1.5"/><circle cx="21" cy="-4" r="1.5"/><circle cx="37" cy="-16" r="1.5"/><circle cx="-22" cy="-31" r="1.5"/></g>
+ <path d="M-11 -31l8 -6 20 6 -8 6Z" fill="#f7fbff"/>
+ <path d="M-11 -31v13l20 6v-13m0 13 8-6v-13" fill="#d3e5ff"/>
+ <use href="#rotor" transform="translate(-56 50) skewY(-15)"/>
+ <use href="#rotor" transform="translate(98 31) skewY(12)"/>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none" stroke="#2256bc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<title>STM32 microcontroller package with pins and circuit traces</title>
+<defs>
+ <linearGradient id="metal" x2="0" y2="1">
+  <stop stop-color="#deeaff"/><stop offset=".25" stop-color="#f8fbff"/><stop offset=".65" stop-color="#e4eeff"/><stop offset="1" stop-color="#c4dafa"/>
+ </linearGradient>
+ <linearGradient id="cap" x2=".7" y2="1">
+  <stop stop-color="#f9fcff"/><stop offset="1" stop-color="#d6e5fe"/>
+ </linearGradient>
+</defs>
+<g transform="translate(200 109)">
+<g transform="matrix(1 .48 -1 .48 0 10)" stroke-width="1.2" stroke="#719ade">
+<g id="traces">
+ <path d="M-42 -55v-23l-13 -13v-20M-33 -56v-26l-9 -9v-35M-21 -56v-46M-8 -55v-36l19 -19v-11M4 -55v-26l21 -21v-24M15 -55v-21l25 -25M29 -55v-19l22 -22M42 -55v-17l33 -33"/>
+ <g fill="#e8f1ff">
+ <circle cx="-55" cy="-111" r="3.4"/><circle cx="-42" cy="-126" r="3.4"/><circle cx="-21" cy="-102" r="3.4"/><circle cx="11" cy="-121" r="3.4"/>
+ <circle cx="25" cy="-126" r="3.4"/><circle cx="40" cy="-101" r="3.4"/><circle cx="51" cy="-96" r="3.4"/><circle cx="75" cy="-105" r="3.4"/>
+ </g>
+</g>
+<use href="#traces" transform="rotate(90)"/><use href="#traces" transform="rotate(180)"/><use href="#traces" transform="rotate(270)"/>
+</g>
+<defs>
+ <path id="pin" d="M0 0l8 -4v-5l7 -3v4l-4 2v5L3 4 0 3Z" fill="#d7e7ff" stroke-width="1.15"/>
+ <g id="pins"><use href="#pin" x="-16.0" y="58.6"/><use href="#pin" x="-22.4" y="55.5"/><use href="#pin" x="-28.8" y="52.5"/><use href="#pin" x="-35.2" y="49.4"/><use href="#pin" x="-41.6" y="46.3"/><use href="#pin" x="-48.0" y="43.2"/><use href="#pin" x="-54.4" y="40.2"/><use href="#pin" x="-60.8" y="37.1"/><use href="#pin" x="-67.2" y="34.0"/><use href="#pin" x="-73.6" y="31.0"/><use href="#pin" x="-80.0" y="27.9"/><use href="#pin" x="-86.4" y="24.8"/><use href="#pin" x="-92.8" y="21.7"/><use href="#pin" x="-99.2" y="18.7"/></g>
+</defs>
+<g transform="translate(0 -2)">
+ <use href="#pins" transform="translate(0 12) scale(1 -1)"/>
+ <use href="#pins" transform="translate(0 12) scale(-1 -1)"/>
+ <path d="M-97 -7L0 -53.56 97 -7V9L0 55.56 -97 9Z" fill="#c1d8ff"/>
+ <path d="M-97 3L0 49.56 97 3M0 39.56V55" fill="none"/>
+ <path d="M-97 -7L0 -53.56 97 -7 0 39.56Z" fill="url(#cap)"/>
+ <path d="M-88 -7L0 -49.24 88 -7 0 35.24Z" stroke-width=".85" stroke="#79a2e4"/>
+ <ellipse cx="-68" cy="-7" rx="5" ry="2.6" fill="#9cbff4"/>
+ <g transform="matrix(1 .48 -1 .48 0 -7)">
+  <text y="4" fill="#2152ae" stroke="none" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="-.6">STM32</text>
+  <path d="M-18 13H18M-10 18H10" stroke="#6793d8"/>
+ </g>
+ <use href="#pins"/><use href="#pins" transform="scale(-1 1)"/>
+</g>
+</g>
+</svg>
